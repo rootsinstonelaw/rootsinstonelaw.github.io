@@ -76,3 +76,18 @@ section.related a,ul.questions a{border:0;font-weight:600}
 section.related .why,ul.questions .why{display:block;font-size:.88rem;color:var(--muted);margin-top:.1rem;line-height:1.45}
 section#questions{margin:0 0 2rem;padding:0 0 .5rem}
 @media (max-width:640px){section.related a,ul.questions a{font-size:1rem}}
+
+/* FAQ page */
+p.intro{text-align:left;max-width:36rem}
+ul.faq-toc{margin:1.4rem 0 2.4rem;columns:2;column-gap:2rem}
+ul.faq-toc li{border-bottom:0;padding:.28rem 0;break-inside:avoid}
+ul.faq-toc li a{border:0;font-size:.95rem;line-height:1.4}
+.faq-item{padding:0 0 1.15rem;margin:0 0 1.35rem;border-bottom:1px solid var(--rule)}
+.faq-item:last-of-type{border-bottom:0}
+.faq-item h2{font-size:1.12rem;line-height:1.35;margin:0 0 .45rem}
+.faq-item p{margin:0 0 .45rem}
+.faq-item p.more{font-size:.88rem;color:var(--muted);text-align:left;margin:0}
+.faq-item p.more a{border-bottom:0;font-weight:600}
+footer a{color:var(--gold-light);border-bottom-color:rgba(216,189,120,.45)}
+footer a:hover{color:#f0e2bd;border-bottom-color:var(--gold-light)}
+@media (max-width:640px){ul.faq-toc{columns:1}}
